@@ -2,8 +2,8 @@
 
 import PackageDescription
 
-let repo = "PodSpecs"
-let version = "4.8.0.6021"
+let repo = "PodSpecs-Nightly"
+let version = "4.8.1-nightly.6025"
 
 let package = Package(
     name: "SciChart",
@@ -21,7 +21,7 @@ let package = Package(
         .binaryTarget(
             name: "SciChart",
             url: "https://github.com/ABTSoftware/\(repo)/releases/download/v\(version)/SciChart_iOS_\(version).zip",
-            checksum: "055635fdb6614d8ca9b1151747bed8f7c5982665970c2b96ffcca18ca82b7608"
+            checksum: "b370442c0e1cf6f8e099165c1466162b03ccf840aa203d240429ff85137ffdc8"
         ),
     ]
 )
